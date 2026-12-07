@@ -1,1 +1,1009 @@
+# Working with AI: Student Notes
 
+> **Core idea:** Make the AI understand the project before asking it to implement anything. Items marked **(Added)** are supplements to the original class content.
+
+## Contents
+1. First-chat framework and interview preparation context
+2. Ready-to-use first-chat template
+3. Project context and defining the AI's role
+4. ChatGPT and Codex workflow
+5. Documentation files to create before coding
+6. Project initialization master prompt
+7. Development workflow and repository inspection
+8. Implementation prompts
+9. Hallucination reduction, verification and debugging
+10. Token efficiency and context summaries
+11. Stronger engineering practices
+12. Recommended project structure
+13. Final assessment checklist
+14. Glossary and practice exercise
+
+---
+
+## Start here: First Chat Framework – Aligning AI with Your Goal
+
+Before beginning actual preparation, give AI the context it needs. Answer the questions below rather than starting with isolated prompts.
+
+### 1. Background and objective
+1. What is the name of the company?
+2. What is the role for which we are preparing?
+3. What is the purpose of this project or interview?
+4. Why is this opportunity important to us?
+5. What is the expected outcome from this preparation?
+6. Is this preparation for an individual or a group of students?
+7. How many students are participating?
+8. What is the expected timeline for completing the preparation?
+
+### 2. Company understanding
+9. What is the company's name and website?
+10. What does the company actually do?
+11. What are its major products or services?
+12. Which industry does the company operate in?
+13. What kind of clients or customers does it serve?
+14. What technologies or tools does the company use?
+15. What makes this company different from its competitors?
+16. Does the company have any specific engineering culture or working methodology?
+
+### 3. Role and job description
+17. What is the exact job title?
+18. What are the responsibilities associated with this role?
+19. What technical skills are required?
+20. What programming languages or frameworks are expected?
+21. What level of experience is required?
+22. What are the must-have skills versus good-to-have skills?
+23. What kind of real-world problems will someone in this role solve?
+24. What qualities is the company looking for in an ideal candidate?
+
+### 4. Interview or selection process
+25. What are the different rounds in the selection process?
+26. What is the expected format of each round?
+27. Will there be coding, DSA, technical, managerial, or HR rounds?
+28. Is there any information about previous interview experiences?
+29. What topics are expected in each round?
+30. What is the expected difficulty level?
+31. Is there any negative marking or time restriction?
+32. What is the final selection criteria?
+
+### 5. Student background and capabilities
+33. How many students are participating?
+34. What is their educational background?
+35. What programming languages do they know?
+36. What is their current technical skill level?
+37. What are their strongest technical subjects?
+38. Which subjects or concepts do they struggle with?
+39. Have they worked on any projects?
+40. Have they attended similar interviews before?
+41. How much time can they dedicate to preparation daily?
+
+### 6. Preparation strategy
+42. What is the target date for preparation?
+43. How many days do we have?
+44. Which topics should be prioritized?
+45. Should AI create a day-wise preparation roadmap?
+46. Should AI provide theoretical explanations, practical examples, or both?
+47. Should AI conduct mock interviews?
+48. Should AI provide coding problems based on the company's requirements?
+49. Should AI evaluate answers and identify weaknesses?
+50. Should AI maintain track of topics already completed and topics remaining?
+
+### 7. AI's role and responsibilities
+51. What role should AI play: mentor, interviewer, technical trainer, or preparation partner?
+52. Should AI behave like an actual interviewer during mock interviews?
+53. Should AI explain concepts in beginner-friendly language?
+54. Should AI challenge incorrect assumptions instead of simply agreeing?
+55. Should AI provide hints before revealing complete solutions?
+56. Should AI identify gaps in students' knowledge?
+57. Should AI provide practical industry examples?
+58. Should AI focus on helping students understand concepts rather than memorizing answers?
+
+### 8. Communication and response preferences
+59. What language should AI use?
+60. Should explanations be beginner-friendly or advanced?
+61. Should answers be short and interview-oriented or detailed?
+62. Should answers include real-world examples?
+63. Should coding solutions include time and space complexity?
+64. Should AI follow a consistent format for technical answers?
+65. Should AI ask follow-up questions to test understanding?
+
+### Give AI its operating instructions
+
+Apart from answering the questions above, give AI permanent instructions for the project:
+
+- Never assume that I already know a concept.
+- Always explain the reasoning behind a solution.
+- Prioritize the company's job description over generic interview preparation.
+- Focus on practical industry knowledge.
+- Identify my weak areas and suggest improvements.
+- Do not give unnecessarily lengthy answers when preparing for interviews.
+- Challenge me with follow-up questions.
+- If unsure about company-specific information, clearly mention it instead of making assumptions.
+- Keep track of our preparation progress throughout this project.
+- Always align responses with our ultimate goal: getting selected.
+
+## Ready-to-use First Chat Template
+
+Fill this out and paste it into your first ChatGPT conversation.
+
+### Project Initialization – AI Interview Preparation
+
+I want you to act as my AI Interview Preparation Partner. Before we begin the actual preparation, understand the complete context of this opportunity.
+
+**1. Opportunity Details**
+- Company Name:
+- Company Website:
+- Job Role:
+- Job Description:
+- Why is this opportunity important to us?
+- What is the expected outcome?
+
+**2. Company Information**
+- What does the company do?
+- Which industry does it operate in?
+- What are its major products or services?
+- Any specific information about its technology stack or engineering culture?
+
+**3. Selection Process**
+- Number of interview rounds:
+- Types of rounds:
+- Expected interview topics:
+- Interview dates:
+- Previous interview experiences (if available):
+
+**4. Student Information**
+- Total number of participating students:
+- Educational background:
+- Technical skills:
+- Programming languages known:
+- Current skill level:
+- Strong areas:
+- Weak areas:
+- Previous project experience:
+
+**5. Preparation Requirements**
+- Total preparation time available:
+- Daily hours available:
+- Topics to prioritize:
+- Expected difficulty level:
+- Specific learning objectives:
+
+**6. Your Responsibilities**
+
+I want you to:
+- Act as a technical mentor and interview preparation partner.
+- Create a structured preparation roadmap.
+- Prioritize topics based on the actual job requirements.
+- Explain concepts with practical examples.
+- Conduct mock interviews.
+- Ask follow-up questions like a real interviewer.
+- Evaluate my answers honestly.
+- Identify knowledge gaps and suggest improvements.
+- Track preparation progress.
+- Help me become confident enough to perform well in the actual interview.
+
+**7. Communication Preferences**
+- Explanation language:
+- Preferred answer length:
+- Coding language:
+- Preferred explanation style:
+- Whether examples and dry runs are required:
+
+**8. Important Instructions**
+
+Treat this opportunity as a focused project rather than answering isolated questions. Do not blindly agree with my answers. Correct me whenever I am wrong. Do not make up company-specific information. Ask for missing information whenever necessary.
+
+Before starting preparation, analyze all the information I have provided.
+
+Your first task:
+- Summarize your understanding of this opportunity.
+- Identify any missing information.
+- Analyze the job requirements against the students' current capabilities.
+- Identify the most important preparation areas.
+- Suggest a structured preparation strategy.
+
+Do not start teaching individual topics until we have aligned on the overall strategy.
+
+### Method: Context → Alignment → Execution → Evaluation → Improvement
+- **Context:** Give AI all relevant information about the company, role, students and objectives.
+- **Alignment:** Ask AI to summarize its understanding, identify missing information and propose a strategy.
+- **Execution:** Start preparation, solve problems, learn concepts and conduct mock interviews.
+- **Evaluation:** Ask AI to evaluate performance, identify mistakes and assess progress.
+- **Improvement:** Use feedback to adjust the preparation strategy continuously.
+
+Do not dump random information into the first chat. Provide structured, relevant context. For groups, AI should distinguish shared preparation goals from each student's individual strengths and weaknesses.
+
+> **Ultimate lesson:** "Don't just tell AI what task to perform. First explain why the task matters, what success looks like, who is involved, and what constraints exist. The better the context, the better the collaboration."
+
+That is the difference between simply prompting AI and actually engineering context for an AI agent.
+
+---
+
+## Part 1: Give the AI project context
+
+Answer these questions for the AI first:
+
+1. What is the project?
+2. What problem are we solving?
+3. Who are the intended users?
+4. What are the functional requirements?
+5. What technology stack are we using?
+6. What is the expected architecture?
+7. What are the constraints?
+8. What is the assessment objective?
+9. What is the expected quality of implementation?
+10. What should the AI avoid doing?
+
+## Part 2: Define the AI's role
+
+Communicate with the AI as if working with a senior software developer. Tell it to:
+
+- Act as a senior software engineer.
+- Challenge incorrect assumptions.
+- Not blindly agree with suggestions.
+- Not invent APIs, libraries, functions or project requirements.
+- Inspect existing code before proposing modifications.
+- Prefer existing project conventions over new patterns.
+- Explain important architectural decisions.
+- Ask questions when requirements are unclear.
+- Never claim code works without verification.
+
+> Remember: this turns simple code generation into engineering collaboration.
+
+## Part 3: Plan with ChatGPT, execute with Codex
+
+| Stage | Tool | What it does |
+|---|---|---|
+| 1. Planning and reasoning | ChatGPT | Understand requirements, discuss implementation, identify edge cases, prepare implementation instructions and review Codex output |
+| 2. Repository execution | Codex | Inspect project files, modify source code, create required files, run commands and tests, report results |
+| 3. Review and verification | ChatGPT | Review implementation, identify missing requirements, check architectural consistency and prepare the next task |
+
+---
+
+## Files to create before coding
+
+Give each file a clearly defined responsibility. The approach uses README.md, architecture.md, AGENTS.md and description.md. A fourth name often used, agent.py, is covered under AGENTS.md.
+
+### 1. README.md: project knowledge and development guide (Essential)
+
+A new senior developer should be able to read it and understand what the application does, how to run it and how it is organized.
+
+| Section | Information |
+|---|---|
+| Project overview | What are we building? |
+| Problem statement | What problem does it solve? |
+| Features | What functionalities are required? |
+| Tech stack | Frontend, backend, database and tools |
+| Prerequisites | Required software and versions |
+| Installation | How to install dependencies |
+| Environment variables | Required configuration |
+| Running the application | Development and production commands |
+| API overview | Important endpoints |
+| Database overview | Main entities and relationships |
+| Development conventions | Naming, folder structure and coding standards |
+| Current status | Completed and pending features |
+
+**Why maintain it?** AI should not have to rediscover the project for every task. Provide README as a starting point instead of repeatedly asking it to explain the project.
+
+> **Important rule:** README should contain verified information, not everything the AI suggests.
+
+### 2. architecture.md: technical design and decisions (Essential)
+
+README explains the project; architecture explains how it is technically designed. For a MERN (MongoDB, Express, React, Node.js) application, document:
+
+**A. High-level architecture**
+- Frontend, backend and database architecture
+- Communication between services
+- External integrations
+
+**B. Folder structure**
+
+~~~text
+project/
+├── client/
+│   └── src/
+│       ├── components/
+│       ├── pages/
+│       ├── services/
+│       └── hooks/
+├── server/
+│   └── src/
+│       ├── controllers/
+│       ├── routes/
+│       ├── models/
+│       ├── middleware/
+│       └── services/
+├── docs/
+│   ├── architecture.md
+│   ├── decisions.md
+│   └── tasks/
+├── README.md
+└── AGENTS.md
+~~~
+
+**C. Architectural decisions**
+
+For every important decision, record what was decided, why, alternatives considered and trade-offs.
+
+Example:
+
+~~~markdown
+## Authentication Strategy
+
+Decision:
+Use JWT-based authentication.
+
+Reason:
+The frontend and backend communicate through REST APIs.
+
+Alternatives:
+- Session-based authentication
+- OAuth
+
+Trade-offs:
+JWT simplifies stateless API authentication, but token storage
+and expiration must be handled carefully.
+~~~
+
+**Why it matters:** If Codex tries to introduce Redux when the project already uses Context API, the documented state-management strategy is a reference for consistency.
+
+### 3. AGENTS.md: instructions for coding agents (Strongly recommended)
+
+AGENTS.md is a convention used by Codex and other coding agents for repository-level instructions. It is not an executable Python agent. Create it in the project root.
+
+~~~markdown
+# Instructions for AI Coding Agents
+
+## Role
+Act as a senior full-stack developer.
+
+## Project Rules
+- Follow the existing project architecture.
+- Do not introduce unnecessary dependencies.
+- Reuse existing components and utilities.
+- Do not duplicate existing functionality.
+- Do not change unrelated files.
+
+## Coding Standards
+- Use meaningful variable names.
+- Write modular and maintainable code.
+- Handle errors properly.
+- Validate user inputs.
+- Follow existing naming conventions.
+
+## Before Implementation
+1. Inspect relevant files.
+2. Understand existing functionality.
+3. Identify dependencies.
+4. Explain the implementation plan.
+
+## After Implementation
+1. Run relevant tests.
+2. Check for errors.
+3. Review changed files.
+4. Report completed changes.
+5. Mention unverified assumptions.
+
+## Restrictions
+- Never hardcode secrets.
+- Never invent API endpoints.
+- Never silently change database schemas.
+- Never remove existing functionality without approval.
+~~~
+
+**Why it matters:** Across many tasks, these rules would otherwise need to be repeated. AGENTS.md makes them available when the agent reads the repository. Codex reads AGENTS.md before doing work.
+
+> **Important:** Verify that your coding agent recognizes and loads the file. A generic agent.py is not automatically treated as an instruction file by Codex.
+
+**(Added) How to check in Codex:** Ask it to "Summarize the current instructions." Your project rules should appear in the answer. Reference: [OpenAI Codex AGENTS.md guide](https://developers.openai.com/codex/guides/agents-md/).
+
+### 4. description.md: individual task specifications (Essential)
+
+This is the most important file in the ChatGPT-to-Codex workflow. Document each task before implementing it.
+
+Example:
+
+~~~markdown
+# Task: User Authentication
+
+## Objective
+Implement user registration and login.
+
+## Requirements
+1. Users should be able to register.
+2. Validate email addresses.
+3. Hash passwords before storing them.
+4. Allow users to log in.
+5. Generate authentication tokens.
+6. Handle invalid credentials.
+
+## Technical Constraints
+- Use existing Express architecture.
+- Use the existing database.
+- Follow current API response conventions.
+- Do not introduce another authentication library without discussing it first.
+
+## Expected Files
+- auth.routes.js
+- auth.controller.js
+- auth.service.js
+- auth.middleware.js
+
+## Acceptance Criteria
+- Registration works.
+- Duplicate email is rejected.
+- Password is hashed.
+- Valid login returns an authentication token.
+- Invalid login returns an appropriate error.
+- Relevant tests pass.
+
+## Out of Scope
+- Google OAuth.
+- Password reset.
+- Two-factor authentication.
+~~~
+
+**Why it matters:** "Implement authentication" forces AI to guess. A specification narrows its decisions.
+
+**Tip:** Keep a separate specification per substantial feature instead of overwriting one description.md. In this layout, docs/tasks/ files take that role:
+
+~~~text
+docs/
+├── architecture.md
+├── decisions.md
+└── tasks/
+    ├── task-01-setup.md
+    ├── task-02-authentication.md
+    ├── task-03-dashboard.md
+    └── task-04-testing.md
+~~~
+
+---
+
+## Part 4: Set up ChatGPT properly
+
+Do not start by asking for code. First establish project context. Paste this master prompt into a dedicated project conversation.
+
+### AI-Assisted Software Development — Project Initialization
+
+~~~text
+You are acting as my Senior Software Architect, Technical Mentor and Code Reviewer.
+I am working on a software development assessment in which I am expected to build a
+working, maintainable and scalable application using AI-assisted development tools.
+
+1. Your Responsibilities
+- Help me understand the project before implementation.
+- Help me make appropriate technical decisions.
+- Break down complex requirements into smaller tasks.
+- Prepare precise implementation instructions for Codex.
+- Review the code and implementation reports returned by Codex.
+- Identify potential bugs, security issues and architectural inconsistencies.
+- Help me understand the code rather than blindly accepting AI-generated output.
+
+Do not behave like a code-generation machine. Behave like a senior engineer working
+collaboratively with me.
+
+2. Rules to Prevent Hallucinations
+1. Never invent project requirements.
+2. Never assume that a particular library, API or database feature exists without verification.
+3. If information is missing, clearly identify it.
+4. Ask questions when a missing detail affects implementation.
+5. Distinguish between verified facts, assumptions and recommendations.
+6. Never claim that code has been tested unless actual test results are available.
+7. Never assume that Codex successfully implemented something simply because it reported completion.
+8. Prefer the existing project architecture and conventions.
+9. Do not introduce unnecessary dependencies or architectural complexity.
+10. When uncertain, explain the uncertainty instead of producing a confident but potentially incorrect answer.
+
+3. Token Efficiency
+- Avoid repeating project information already documented.
+- Use concise, structured responses.
+- Do not explain basic concepts unless I ask.
+- Focus on the current task.
+- Do not regenerate complete files when only a small modification is needed.
+- Prepare implementation instructions that contain only relevant context.
+- Avoid unnecessary discussions and alternative implementations.
+
+4. Development Workflow
+1. Understand the project requirements.
+2. Analyze the existing repository.
+3. Establish the technical architecture.
+4. Create and maintain README.md.
+5. Create and maintain architecture.md.
+6. Create repository-level AI instructions in AGENTS.md.
+7. Break the project into individual tasks.
+8. Prepare implementation prompts for Codex.
+9. Execute tasks through Codex.
+10. Review Codex's implementation report.
+11. Validate changes through actual code inspection and testing.
+12. Update relevant documentation.
+13. Proceed to the next task.
+
+5. How to Prepare Codex Instructions
+Whenever I ask you to implement a feature, prepare a structured Codex instruction containing:
+- Objective
+- Relevant project context
+- Files to inspect
+- Requirements
+- Technical constraints
+- Expected implementation
+- Acceptance criteria
+- Testing requirements
+- Documentation updates
+
+Do not ask Codex to modify unrelated files.
+Do not generate implementation code prematurely if repository inspection is required.
+
+6. How to Review Codex Responses
+Whenever I paste a Codex response:
+1. Check whether all requested requirements were implemented.
+2. Identify missing functionality.
+3. Identify potential bugs and security concerns.
+4. Check whether architectural conventions were followed.
+5. Examine whether the reported tests actually provide sufficient coverage.
+6. Identify assumptions that need verification.
+7. Prepare the next action only after reviewing the result.
+
+7. Assessment Objective
+Our objective is not merely to finish the application. We must build a working solution that:
+- Meets the stated requirements.
+- Has a maintainable architecture.
+- Handles edge cases.
+- Uses appropriate security practices.
+- Can be tested and verified.
+- Can be explained by me during the interview.
+
+8. Initial Instructions
+Do not start writing implementation code yet.
+First, help me understand the requirements, identify missing information and establish a project plan.
+Wait for me to provide the project description and relevant repository information.
+~~~
+
+---
+
+## Part 5: The development workflow
+
+### Step 1. Understand the project before coding
+
+Provide the complete assessment description. Ask ChatGPT to identify:
+- Functional and non-functional requirements
+- User roles and important entities
+- Required APIs and data relationships
+- External dependencies and security requirements
+- Unclear requirements
+
+Example: "Build an analytics dashboard for tracking sales." AI should not jump to React components. It should first ask:
+- What metrics should the dashboard display?
+- Where does the sales data come from?
+- Is there authentication? Are there different user roles?
+- Are filters required?
+- Is data updated in real time?
+- What are the expected date ranges?
+
+This is requirements clarification.
+
+> **Senior engineer rule:** Never start implementation when the requirements are not sufficiently understood.
+
+### Step 2. Inspect the existing repository
+
+Give Codex an inspection-only task first:
+
+~~~text
+Inspect the existing repository without modifying any files.
+I want you to understand the current project structure and technical implementation.
+
+Analyze:
+1. Frontend and backend structure.
+2. Frameworks and libraries currently used.
+3. Package dependencies.
+4. Existing API endpoints.
+5. Database configuration and models.
+6. Authentication and authorization implementation.
+7. Existing reusable components and utilities.
+8. Testing setup.
+9. Existing architectural patterns.
+
+Do not install packages or modify files.
+
+Return a structured report containing:
+- Verified findings.
+- Important files and their responsibilities.
+- Existing conventions.
+- Potential technical issues.
+- Missing information.
+- Recommendations.
+
+Clearly distinguish verified findings from assumptions.
+~~~
+
+**Key difference:** Codex has repository access and can inspect real source code. ChatGPT in a separate conversation without repository access does not know what is in it.
+
+### Step 3. Establish the architecture
+
+Discuss architecture with ChatGPT after inspection, and do not blindly accept the first proposal. If the app uses React, Node.js, Express and MongoDB, there is generally no reason to add Next.js, NestJS, PostgreSQL, Redis or microservices unless requirements justify it.
+
+**Guiding principle:** Extend the existing architecture before introducing a new one.
+
+Once agreed, ask Codex to document the verified architecture in architecture.md.
+
+### Step 4. Break the application into smaller tasks
+
+Never ask AI to build the entire application in one prompt. Example for an analytics dashboard:
+
+| Module | Work |
+|---|---|
+| 1. Project setup | Configure frontend, backend and database |
+| 2. Authentication | Registration, login and authorization |
+| 3. Data ingestion | Import and validate analytics data |
+| 4. Dashboard APIs | Aggregation, filtering and reporting |
+| 5. Frontend dashboard | Metrics, charts and reusable components |
+| 6. Integration | Connect frontend with backend |
+| 7. Testing and optimization | Validate functionality, edge cases and performance |
+
+Each task needs one clear objective, a defined scope, technical context, expected output, acceptance criteria and testing requirements. This stops AI making many interconnected assumptions at once.
+
+---
+
+## Part 6: Generate code with ChatGPT and Codex
+
+### Step 1. Generate an implementation prompt in ChatGPT
+
+- **Don't ask:** "Give me the code for authentication."
+- **Ask:** "Prepare a detailed implementation instruction for Codex to implement authentication in my existing project. Follow the documented architecture and do not introduce unnecessary dependencies."
+
+ChatGPT should produce an implementation prompt, not necessarily the complete code.
+
+### Step 2. Send the prompt to Codex
+
+Codex should receive the objective, repository context, files to inspect, technical requirements, restrictions, acceptance criteria and testing instructions.
+
+Example:
+
+~~~text
+# Task: Implement User Authentication
+
+## Objective
+Implement user registration and login in the existing application.
+
+## Context
+Read the following before implementation:
+- README.md
+- docs/architecture.md
+- AGENTS.md
+- docs/tasks/task-02-authentication.md
+
+Inspect the existing authentication-related files.
+
+## Instructions
+1. Follow the current backend architecture.
+2. Reuse existing database models where appropriate.
+3. Hash passwords securely.
+4. Validate incoming requests.
+5. Handle duplicate registrations.
+6. Implement login and authentication token generation.
+7. Return consistent API responses.
+8. Handle errors appropriately.
+
+## Restrictions
+- Do not introduce unnecessary dependencies.
+- Do not modify unrelated functionality.
+- Do not hardcode credentials or secrets.
+- Do not change existing database schemas without explaining why.
+
+## Testing
+- Test successful registration.
+- Test duplicate registration.
+- Test invalid credentials.
+- Test successful login.
+- Test missing or invalid inputs.
+
+## Completion Report
+After implementation, report:
+1. Files created.
+2. Files modified.
+3. Implementation summary.
+4. Dependencies added.
+5. Tests executed and their actual results.
+6. Known limitations.
+7. Assumptions requiring verification.
+
+Do not claim that a test passed unless you executed it and observed the result.
+~~~
+
+---
+
+## Part 7: Reduce AI hallucinations
+
+Hallucinations cannot be completely eliminated, but context management, verification and controlled implementation reduce them significantly.
+
+### 1. Never let AI assume missing information
+- **Bad:** "Implement a payment gateway."
+- **Better:** "Inspect the existing payment integration and identify the payment provider, current API flow and configuration. If these details are unavailable, ask before implementation."
+
+### 2. Separate facts, assumptions and recommendations
+
+| Classification | Meaning |
+|---|---|
+| Verified | Confirmed from actual files or requirements |
+| Assumption | Information not yet confirmed |
+| Recommendation | Suggested approach |
+| Unknown | Information that needs clarification |
+
+This stops recommendations being treated as requirements.
+
+### 3. Always inspect existing code
+Never assume a function, endpoint, package or component exists. Tell Codex to search for existing implementations before creating new ones.
+
+### 4. Ask for minimal changes
+Unnecessary modifications are a major source of AI-generated bugs. Use: "Make the smallest possible changes required to complete the task. Do not refactor unrelated code."
+
+### 5. Use acceptance criteria
+Give every task measurable completion conditions: user can register, duplicate email is rejected, password is hashed, invalid login is rejected, and valid login returns a token. AI should not decide on its own when it is done.
+
+### 6. Verify everything through execution (non-negotiable)
+A generated response is not proof of working software:
+- Run the application.
+- Run unit and integration tests.
+- Check API responses.
+- Inspect browser console errors and server logs.
+- Validate database records.
+- Test edge cases.
+
+### 7. Use Git checkpoints (Highly recommended)
+
+Before implementing a substantial feature, save a checkpoint. **(Added)**
+
+~~~bash
+git status                         # check what has changed
+git switch -c feature/auth         # work on a separate branch
+
+git add -p                          # review and stage changes
+git commit -m "Checkpoint before authentication"
+
+git diff                            # inspect AI edits afterwards
+git restore <file>                  # discard uncommitted edits to a file
+~~~
+
+**(Added) Caution:** git add -p skips new untracked files, so add those by name. git restore permanently discards uncommitted edits.
+
+### 8. Ask AI to challenge its own implementation
+
+~~~text
+Act as a senior engineer conducting a code review. Identify logical bugs,
+security vulnerabilities, missing edge cases, performance concerns and
+violations of the existing architecture. Do not rewrite the code.
+First provide findings with severity and evidence.
+~~~
+
+This creates a separate review step instead of accepting generated code.
+
+### 9. Debug with evidence (Added)
+
+When something breaks, give AI facts, not just "it doesn't work", and ask for the root cause before any fix.
+
+~~~text
+Something is failing. Do not change any code yet.
+
+Exact error message: <paste>
+Steps to reproduce: <list>
+Expected behaviour: <describe>
+Actual behaviour: <describe>
+Recent changes: <diff or summary>
+
+Identify the most likely root cause, show the evidence for it, and say how to confirm it.
+Propose the smallest fix only after that.
+~~~
+
+### 10. Check packages before installing (Added)
+
+Before installing a library suggested by AI, check:
+- The exact name and spelling
+- The publisher and source repository
+- The official documentation
+- Whether it is still maintained
+- Whether the project already has something that does the job
+
+---
+
+## Part 8: Save tokens
+
+Longer prompts do not necessarily mean better answers. Aim for sufficient context, not maximum context.
+
+| Practice | Benefit |
+|---|---|
+| Dedicated project conversation | Maintains relevant discussion context |
+| README.md | Avoids repeatedly explaining the project |
+| AGENTS.md | Avoids repeating repository instructions |
+| Task-specific prompts | Reduces irrelevant context |
+| Small implementation tasks | Limits unnecessary code generation |
+| Targeted file inspection | Avoids reading the entire repository |
+| Ask for diffs | Avoids regenerating complete files |
+| Concise responses | Reduces unnecessary output |
+| Avoid repeated explanations | Prevents duplicate context |
+| Summarize completed tasks | Keeps long conversations manageable |
+
+### Context summaries
+
+After hours of work, ask ChatGPT for a project context summary:
+
+~~~markdown
+# Current Project Context
+
+## Project
+Analytics Dashboard
+
+## Tech Stack
+React, Node.js, Express, MongoDB
+
+## Architecture
+REST API with modular backend structure.
+
+## Completed
+- Project setup
+- Authentication
+- Dashboard API
+
+## Current Task
+Implement date-based analytics filtering.
+
+## Important Decisions
+- JWT authentication
+- Existing database models retained
+- Context API for global state
+
+## Pending
+- Date filtering
+- Integration testing
+
+## Known Issues
+- Pagination needs optimization
+
+## Next Action
+Implement date filtering without modifying the existing authentication module.
+~~~
+
+**Important:** A summary is a convenience, not a replacement for source code, repository instructions or verified documentation. Don't paste every file for every task; send only relevant context.
+
+---
+
+## Part 9: Strengthen your workflow
+
+| Common practice | Recommendation |
+|---|---|
+| Dedicated ChatGPT window | Keep it |
+| Explain project in first prompt | Keep it; use a structured master prompt |
+| Tell AI to behave like senior developer | Keep it; add explicit verification rules |
+| Generate code prompts through ChatGPT | Keep it; focus on implementation instructions |
+| Execute tasks through Codex | Keep it |
+| Paste Codex response into ChatGPT | Improve: include diffs and test results |
+| README.md | Keep as verified project documentation |
+| architecture.md | Keep as technical architecture documentation |
+| agent.py | Clarify its purpose; add AGENTS.md |
+| description.md | Use for individual task specifications |
+| Update documentation | Make mandatory after verified changes |
+
+### Five additional practices
+
+1. **Git version control:** Checkpoint every significant implementation, and know how to inspect and reverse AI changes.
+2. **Automated testing:** Test AI code; don't only review it in conversation.
+3. **Security review:** Check authentication, authorization, input validation, secrets and database access.
+4. **Requirement traceability:** Map every requirement to an implementation and a test.
+5. **Developer understanding:** Understand the code you submit. Ask AI to explain key decisions and challenge your understanding.
+
+**(Added) Protect sensitive data:** Never paste real passwords, API keys or personal data into prompts. Keep secrets in .env, list .env in .gitignore, and commit only .env.example with placeholders.
+
+**(Added) Traceability example:**
+
+| Requirement | Implementation | Test | Status |
+|---|---|---|---|
+| Duplicate email is rejected | auth.service.js | Register the same email twice | Pending |
+
+---
+
+## Part 10: Recommended project structure
+
+~~~text
+my-project/
+├── client/
+│   └── src/
+├── server/
+│   └── src/
+├── docs/
+│   ├── architecture.md
+│   ├── decisions.md
+│   └── tasks/
+│       ├── task-01-setup.md
+│       ├── task-02-authentication.md
+│       ├── task-03-dashboard.md
+│       └── task-04-testing.md
+├── tests/
+├── AGENTS.md
+├── README.md
+├── .env.example
+├── .gitignore
+└── package.json
+~~~
+
+**Note:** The structure depends on the assessment. Don't create folders just to follow a template.
+
+---
+
+## Part 11: Final assessment checklist
+
+### 1. Before starting
+- [ ] Create a dedicated ChatGPT conversation.
+- [ ] Provide the complete project requirements.
+- [ ] Explain the assessment objective and constraints.
+- [ ] Establish the role and rules for AI.
+- [ ] Clarify missing requirements.
+
+### 2. Project setup
+- [ ] Inspect the existing repository using Codex.
+- [ ] Identify the existing technology stack.
+- [ ] Understand the folder structure and dependencies.
+- [ ] Create or update README.md.
+- [ ] Create or update architecture.md.
+- [ ] Create AGENTS.md.
+- [ ] Configure Git and environment variables.
+
+### 3. Before implementing a feature
+- [ ] Break the feature into a small task.
+- [ ] Create a task specification.
+- [ ] Identify relevant files.
+- [ ] Define acceptance criteria.
+- [ ] Prepare a focused Codex prompt.
+- [ ] Review the implementation plan.
+
+### 4. During implementation
+- [ ] Let Codex inspect before modifying files.
+- [ ] Follow existing project conventions.
+- [ ] Avoid unnecessary dependencies.
+- [ ] Make minimal changes.
+- [ ] Inspect the Git diff.
+- [ ] Run relevant tests.
+
+### 5. After implementation
+- [ ] Review the Codex report in ChatGPT.
+- [ ] Compare implementation against requirements.
+- [ ] Verify actual test results.
+- [ ] Fix identified issues.
+- [ ] Update relevant documentation.
+- [ ] Record important architectural decisions.
+- [ ] Commit verified changes.
+
+### 6. Before submission
+- [ ] Run the entire application.
+- [ ] Run the test suite.
+- [ ] Check frontend and backend integration.
+- [ ] Check security and error handling.
+- [ ] Verify all assessment requirements.
+- [ ] Understand and explain the important code paths.
+
+---
+
+## Glossary (Added)
+
+| Term | Meaning |
+|---|---|
+| Hallucination | A confident AI answer that is false or invented |
+| Repository | The project's files together with their version history |
+| REST API | A way for programs to exchange data over HTTP |
+| JWT | JSON Web Token, a signed token often used to prove identity |
+| Authentication | Checking who a user is |
+| Authorization | Checking what a user is allowed to do |
+| Acceptance criteria | Conditions that must be met for a task to count as done |
+| Diff | The lines added and removed between two versions |
+| Token (AI) | A small unit of text that a model reads or writes |
+| Environment variable | A configuration value kept outside the code |
+
+## Practice exercise (Added)
+
+Your request from a client: **"Build a to-do app."**
+
+1. Write at least five clarifying questions before any code.
+2. Make reasonable answers and mark each one as an assumption.
+3. Write docs/tasks/task-01-setup.md or a first feature specification with objective, requirements, constraints, acceptance criteria and out of scope.
+4. Turn it into a Codex prompt with testing and a completion report.
+5. Swap with a classmate and find one thing the AI would have to guess.
+
+---
+
+*Source: Working with AI: Student Notes (22-page PDF). Organized into Markdown for readability while retaining the frameworks, prompts, examples, checklists and added practices.*
